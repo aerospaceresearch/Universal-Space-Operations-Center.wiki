@@ -1,6 +1,5 @@
 * [Home](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki)
 * [First Setup](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/First-Setup)
-* [Home](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki)
 * [Overview](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Overview)
 * [Protocol](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol)
   * [XMLReader](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol#XMLReader)
@@ -14,7 +13,7 @@
 * [Sending Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Sending-Data)
   * [Serial](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Sending-Data#Serial)
 * [Manipulating Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Manipulating-Data)
-  * [Mail](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Manipulating-Data#DataModification.java)
+  * [DataModification.java](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Manipulating-Data#DataModification.java)
 * [Exporting Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Exporting-Data)
 * Visualization
   * [Swing](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Swing)
