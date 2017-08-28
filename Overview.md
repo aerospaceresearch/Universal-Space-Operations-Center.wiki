@@ -1,6 +1,6 @@
 Figure 1 shows an overview of the internal structure of the ground station. 
 
-![USOC Overview](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/blob/master/Universal-Space-Operations-Center/wiki/images/usoc_overview.jpg)
+![USOC Overview](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/usoc_overview.jpg)
 
 The main controller coordinates the communication between the GUI and the other USOC components. It is implemented using a Singleton Pattern which means that it can easily be accessed from anywhere in the code. 
 
