@@ -1,7 +1,13 @@
-[Home](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki)<br>
-[First Setup](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/First-Setup)<br>
-[Home](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki)<br>
-[Overview](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Overview)<br>
-[Protocol](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol)
-* [XMLReader](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol#XMLReader)
-* [XMLWriter](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol#XMLWriter)
+* [Home](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki)
+* [First Setup](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/First-Setup)
+* [Home](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki)
+* [Overview](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Overview)
+* [Protocol](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol)
+  * [XMLReader](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol#XMLReader)
+  * [XMLWriter](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Protocol#XMLWriter)
+* Visualization
+  * [Swing](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Swing)
+  * [GNSSPanel](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel)
+    * [Paths](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#Paths)
+    * [Markers](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#Markers)
+    * [OrbitView](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#OrbitView)
