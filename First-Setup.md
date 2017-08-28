@@ -1,5 +1,3 @@
-# First setup
-
 USOC is written in Java 7. It was mainly developed using NetBeans 8.1. 
 
 For using and modifying the ground station you first need to download and install NetBeans and the Java 7 JDK. (Any IDE can be used (or none at all) but it is advised to use NetBeans 8.1)
