@@ -32,4 +32,7 @@ The protocol files used for the ground station has the following structure and k
 |var    |  | same as var for metadata<br>All ground station data is stored in variables. The var tag allows to specify a specific variable that can be handled internally.<br>An unlimited amount of var tags can be placed inside a sensor tag. |
 
 # XMLReader
+The `XMLReader` class is implemented using the Java stax library. The protocol file is parsed using the `XMLStreamReader` class. If new tags are added to the protocol file they need to be added to the XMLReader either within the `XMLStreamConstants.START_ELEMENT` and/or the `XMLStreamConstants.END_ELEMENT` case.
+
 # XMLWriter
+The `XMLWriter` class is implemented using the Java JAXB library. The `writeXML` method uses the `JAXB.marshal(o, f);` to write the current internal data structure to a `xml` file. This can be used in future iterations to automatically write protocol files.
