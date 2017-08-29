@@ -23,6 +23,8 @@ public LineChart(String chartname, String x, String y, String seriesname, TreeMa
 ### IridiumLogPanel
 The picture below shows the IridiumLogPanel.
 
+<img src="https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/iridiumlogpanel.png" alt="IridiumLogPanel" style="width: 200px;"/>
+
 Every time a MailEvent is detected, the text area gets updated with the newest log information. The buttons and labels above have the following purposes:
 
 #### Subject Label
@@ -54,6 +56,8 @@ This allows to reconnect to the mail server in case, an error occured or the con
 
 ### SerialLogPanel
 The picture below shows the SerialLogPanel
+
+<img src="https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/seriallogpanel.png" alt="SerialLogPanel" style="width: 200px;"/>
 
 Every time a SerialEvent is detected, the text area gets updated with the newest log information. The buttons and labels above have the following purposes:
 
