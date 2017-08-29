@@ -13,7 +13,6 @@
 * [Sending Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Sending-Data)
   * [Serial](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Sending-Data#Serial)
 * [Manipulating Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Manipulating-Data)
-  * [DataModification.java](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Manipulating-Data#DataModification.java)
 * [Exporting Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Exporting-Data)
 * Visualization
   * [Swing](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Swing)
