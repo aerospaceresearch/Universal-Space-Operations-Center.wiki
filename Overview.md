@@ -15,4 +15,3 @@ Data sent to an e-mail account can also be automatically integrated into the gro
 Files can be imported into the ground station via a FileChooser. Once Files are selected they are read and pushed to the MainController. Exporting to .csv files is currently supported by USOC. This is done via an ExportController class. 
 
 All these components are described in further detail in their respective sections in this document. 
-Figure 1 shows an overview of the internal structure of the ground station.
