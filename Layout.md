@@ -1,3 +1,14 @@
+# Table of Contents
+
+* [Layout](#layout)
+* [UI Entities](#user-interface-entities)
+* [Persistence](#layout-persistence)
+  * [Saving Layout to a File](#saving-layout-to-a-file-marshalling)
+  * [Loading Layout from a File](#loading-layout-from-a-file-unmarshalling)
+
+
+***
+
 # Layout #
 Since each experiment is different, there is the need to easily change both how the Ground Station looks and what information is displayed to the user.
 A layout is what tells the Ground Station how data should be displayed in the GUI.
@@ -49,6 +60,10 @@ In order to store information about States, Charts, Segments, etc, an interface 
 Two other classes had to be created to represent Sensors and Variables (*SensorDTO.java* and *VarDTO.java*). They are both Data Transfer Objects and should be used only as such. Even though there are already classes for sensors and variables, they hold too much business logic that should not be displayed in the GUI. Besides, storing instances of *Sensor.java* and *Var.java* would make layout files incredibly long and make stored data redundant. The only information that needs to be stored in the layout are sensor and variable names. So, when loading a layout, to load a given variable from a sensor, the application has to go through all sensors, find the one that it belongs, and then look through all variables inside that sensor.
 
 The only *con* of this approach is that sensor names are treated as unique ID's. And such, there should not be two sensors with the same name, as well as two variables with equal data name, inside the same sensor.
+
+
+***
+
 
 ## Layout Persistence ##
 The Ground Station uses the [Jackson FasterXML](https://github.com/FasterXML/jackson) API to store/read layout information. Even though many file formats are supported in this API, the Ground Station only uses JSON.
