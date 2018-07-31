@@ -22,3 +22,5 @@
     * [Paths](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#paths)
     * [Markers](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#markers)
     * [OrbitView](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#orbitview)
+* User Interface
+  * [Layout](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Layout)
