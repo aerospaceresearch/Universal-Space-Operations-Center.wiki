@@ -15,9 +15,7 @@
 * [Manipulating Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Manipulating-Data)
 * [Exporting Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Exporting-Data)
 * Visualization
-  * [Swing](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Swing)
-    * [Charts](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Swing#charts)
-    * [LogPanels](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Swing#logpanels)
+  * [JavaFX](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/JavaFX)
   * [GNSSPanel](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel)
     * [Paths](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#paths)
     * [Markers](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#markers)
