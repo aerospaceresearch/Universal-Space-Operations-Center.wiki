@@ -16,9 +16,9 @@
 * [Exporting Data](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Exporting-Data)
 * Visualization
   * [JavaFX](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/JavaFX)
+  * [Layout](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Layout)
+  * [Layout Creation](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/LayoutCreation)
   * [GNSSPanel](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel)
     * [Paths](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#paths)
     * [Markers](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#markers)
     * [OrbitView](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/GNSSPanel#orbitview)
-* User Interface
-  * [Layout](https://github.com/aerospaceresearch/Universal-Space-Operations-Center/wiki/Layout)
