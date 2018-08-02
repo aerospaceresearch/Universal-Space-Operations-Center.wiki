@@ -1,8 +1,8 @@
-Protocols are an essential part for the Univeral Space Operation Center. They define the way in which the incoming data is interpreted. 
+Protocols are an essential part for the Universal Space Operation Center. They define the way in which the incoming data is interpreted.
 
 Protocols are declared using .xml files. These files have the benefit of being both human- and machine-readable through the use of tags and attributes.
 An example of an xml file is shown below.
- 
+
 ![XML Structure](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/xml.png)
 
 The protocol files used for the ground station has the following structure and key words:

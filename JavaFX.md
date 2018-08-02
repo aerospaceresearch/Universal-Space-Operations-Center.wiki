@@ -1,9 +1,23 @@
-The Swing GUI is considered deprecated but since it was used for a long time and can be found in the older versions of the ground station this is left in.
+After it's first iteration, USOC has been ported from Swing to JavaFX. After the summer of 2018, it has suffered some modifications, particularly in the visualization module (GUI).
 
-The GUI ist devided into two sections each represented by a `JTabbedPane`. The first section contains one tab for displaying sensor charts and another for displaying the `GNSSPanel`. The GNSSPanel is described in more detail in its own section [here]().
-The second section features one tab for the SerialLogPanel and one for the IridiumLogPanel. These offer a text area for displaying log messages as well as to interact with the controllers, e.g. connecting a serial port.
+The MainWindow can be divided into 3 sections (all inside a SplitPane). Each of these sections (which we will call panels from now on) are implemented on individual class files, to allow more modularity.
 
-## Charts
+## State Panel
+The picture below shows the State Panel:
+
+
+It holds groups of states (called Segments). Each state can represent a data point from a given sensor. A ContextMenu (the menu that appears when an item is right clicked) allows for easy modification of this panel(Add/Remove segments, assign data to individual states, etc).
+
+## USOC Panel
+The pictures below shows the USOC Panel:
+
+This is the central item of the MainWindow. It has two components, inside of a TabPane:
+* The Chart Grid
+* The GNSS View
+
+Similarly to the State Panel, the Chart Grid also has a set of features accessible through a ContextMenu.
+
+### Charts
 The charts in the Java Swing GUI are implemented using the `JFreeChart` library. This library allows to draw line charts (which are good for displaying sensor data) relatively easy.
 
 The charts are connected to the MainController using the Observer Pattern described in the Internal Communication section and get updated every time new data is parsed.
