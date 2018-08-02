@@ -5,7 +5,7 @@ The MainWindow can be divided into 3 sections (all inside a SplitPane). Each of 
 ## State Panel
 The picture below shows the State Panel:
 
-![State Panel](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/State.jpg)
+![State Panel](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/state.jpg)
 
 It holds groups of states (called Segments). Each state can represent a data point from a given sensor. A ContextMenu (the menu that appears when an item is right clicked) allows for easy modification of this panel(Add/Remove segments, assign data to individual states, etc).
 
