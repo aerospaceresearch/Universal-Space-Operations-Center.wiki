@@ -14,7 +14,7 @@ Layout creation was something that was needed to fit the needs of the ground sta
 
 The Initial Window is the first thing that is prompted to the user when USOC starts. It looks like this:
 
-![Initial Window](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/initialwindow.jpg)
+![Initial Window](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/initialwindow.png)
 
 Three steps can be taken from here:
 - Creation of a new layout
@@ -32,13 +32,13 @@ More information on how the application handles Layouts can be seen [here](https
 
 The LayoutCreator is the visual interface that let's the user set up his own settings and data. It looks like this:
 
-![Layout Creator](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_general.jpg)
+![Layout Creator](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_general.png)
 
-![State Panel Properties](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_state.jpg)
+![State Panel Properties](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_state.png)
 
-![USOC Panel Properties](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_usoc.jpg)
+![USOC Panel Properties](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_usoc.png)
 
-![Log Panel Properties](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_log.jpg)
+![Log Panel Properties](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/lc_log.png)
 
 Here, the user can select which settings are best for the experiment's needs. Each panel also has it's own settings and tweaks.
 
