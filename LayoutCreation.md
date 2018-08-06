@@ -49,6 +49,7 @@ After this process, the user is prompted to either assign data to the UI element
 After selecting all the desired settings, a popup is shown asking the user if he wants to assign data to charts/states now or later. In this process, the Assign Data Window is shown.
 
 It looks like this:
+
 ![Assign Data Window](https://raw.githubusercontent.com/wiki/aerospaceresearch/Universal-Space-Operations-Center/images/AssignData.jpg)
 
 On the left, there's a tree of the previous charts and segments selected. If a user clicks on a UI element, on the right text area will appear what variables are assigned to it. In order to manage that, the user has to click a chart/state and selected 'Manage Variables'. This will show the Variable Management Window:
